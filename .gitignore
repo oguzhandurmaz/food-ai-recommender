@@ -1,0 +1,22 @@
+# Python envs
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend (Node & Build)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDEs & System
+.vscode/
+.idea/
+pyrefly.toml
+.DS_Store
+Thumbs.db
