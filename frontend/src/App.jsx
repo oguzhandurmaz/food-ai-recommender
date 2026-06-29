@@ -74,7 +74,7 @@ export default function App() {
       {/* HEADER */}
       <header className="mb-8 text-center md:text-left">
         <span className="text-3xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-[#630ed4] to-[#a53b29]">
-          GourmetAI
+          FoodAI
         </span>
         <p className="text-[#4a4455] text-sm mt-1">Discover Your Next Meal with Intelligence</p>
       </header>

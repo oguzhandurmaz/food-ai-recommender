@@ -1,8 +1,8 @@
-# 🍔 GourmetAI: Intelligent Gastro-Recommender
+# 🍔 FoodAI: Intelligent Gastro-Recommender
 
-GourmetAI is a modern, full-stack web application that provides personalized restaurant recommendations using AI. Powered by **Google Gemini**, the application analyzes the user's mood, location, budget, preferred cuisine, and search radius to recommend the most suitable dining experiences nearby.
+FoodAI is a modern, full-stack web application that provides personalized restaurant recommendations using AI. Powered by **Google Gemini**, the application analyzes the user's mood, location, budget, preferred cuisine, and search radius to recommend the most suitable dining experiences nearby.
 
-Built with a scalable architecture, GourmetAI combines a **FastAPI** backend with a **React (Vite)** frontend, delivering both high performance and a modern user experience.
+Built with a scalable architecture, FoodAI combines a **FastAPI** backend with a **React (Vite)** frontend, delivering both high performance and a modern user experience.
 
 ---
 
